@@ -35,15 +35,15 @@ $(document).ready(function(){
 		$('#b22').animate({top:topHBD, left: vw}, 500);
 		$('#b33').animate({top:topHBD, left: vw + gap}, 500);
 		
-		// AREESHA Row (Bottom) - 7 Balloons
-		var startPos = vw - (gap * 3); // Center 'E' in middle
-		$('#b44').animate({top:topAREESHA, left: startPos}, 500);
-		$('#b55').animate({top:topAREESHA, left: startPos + (gap*1)}, 500);
-		$('#b66').animate({top:topAREESHA, left: startPos + (gap*2)}, 500);
-		$('#b77').animate({top:topAREESHA, left: startPos + (gap*3)}, 500);
-		$('#b88').animate({top:topAREESHA, left: startPos + (gap*4)}, 500);
-		$('#b99').animate({top:topAREESHA, left: startPos + (gap*5)}, 500);
-		$('#b100').animate({top:topAREESHA, left: startPos + (gap*6)}, 500);
+		// BESTIE Row (Bottom) - 6 Balloons (Changed from 7 to 6)
+		var startPos = vw - (gap * 2.5); // Center 'BESTIE' in middle
+		$('#b44').animate({top:topAREESHA, left: startPos}, 500);               // B
+		$('#b55').animate({top:topAREESHA, left: startPos + (gap*1)}, 500);     // E
+		$('#b66').animate({top:topAREESHA, left: startPos + (gap*2)}, 500);     // S
+		$('#b77').animate({top:topAREESHA, left: startPos + (gap*3)}, 500);     // T
+		$('#b88').animate({top:topAREESHA, left: startPos + (gap*4)}, 500);     // I
+		$('#b99').animate({top:topAREESHA, left: startPos + (gap*5)}, 500);     // E
+		$('#b100').hide(); // Hide the extra 7th balloon
 	}
 
 	// Resize window par dobara arrange karein
